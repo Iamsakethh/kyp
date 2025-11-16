@@ -1,0 +1,56 @@
+# Python virtual environment
+venv/
+env/
+*.pyc
+__pycache__/
+*.egg-info/
+.Python
+
+# Streamlit cache
+.streamlit/
+*.streamlit.run
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+*.log
+
+# Data files (keep CSV structure but exclude large files)
+*.csv.gz
+*.zip
+
+# Large model files (excluded from git, users can download separately)
+bert_finetuned_3class_final/model.safetensors
+model/fake_model.joblib
+model/new_fake_model.joblib
+model/new_fake_model_features.joblib
+fake_review_training.csv
+train_fake_model.py
+
+# Large data files
+data/*.csv
+data/*.xlsx
+
+# Model cache (optional - can be large)
+*.onnx
+cache/
+
+# Environment variables
+.env
+.env.local
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# OS temp files
+$RECYCLE.BIN/
+.Trash*/
